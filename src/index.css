@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+:root{--bg:#F8FAFC;--fg:#0F172A;--mut:#475569;--acc:#0E7490;--on:#fff;--ok:#047857;--line:rgb(15 23 42/.07);color-scheme:light}
+.dark{--bg:#0B1120;--fg:#F1F5F9;--mut:#94A3B8;--acc:#22D3EE;--on:#0B1120;--ok:#34D399;--line:rgb(148 163 184/.1);color-scheme:dark}
+@theme inline{--color-bg:var(--bg);--color-fg:var(--fg);--color-mut:var(--mut);--color-acc:var(--acc);--color-on:var(--on);--color-ok:var(--ok);--color-line:var(--line);--font-sans:'IBM Plex Sans Arabic',system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{background-color:var(--bg);color:var(--fg);font-family:var(--font-sans);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px}
+.fade-edges{mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 90%,transparent);mask-composite:intersect}
+.wire{position:relative;outline:1.5px dashed var(--acc);outline-offset:4px;background:transparent!important;border-color:transparent!important;box-shadow:none!important;color:transparent!important}
+.wire>*{visibility:hidden}
+.wire::after{content:attr(data-tag);position:absolute;top:0;left:0;direction:ltr;font:13px ui-monospace,monospace;color:var(--acc);padding:2px 6px}
