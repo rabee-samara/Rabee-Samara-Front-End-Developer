@@ -4,6 +4,7 @@ import { SiTailwindcss, SiShadcnui, SiMui } from 'react-icons/si'
 import Build from './Build'
 import TiltCard from './TiltCard'
 import Logo from './Logo'
+import Art from './Art'
 import { Button } from './ui/button'
 import { Card } from './ui/card'
 import about from '../assets/about.jpg'
@@ -35,8 +36,15 @@ export function About({ t }) {
       </Build>
       <Build className={wrap}>
         <H>{t.doT}</H>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {t.do.map((x) => <li key={x} data-tag="<Service />"><Card className="h-full leading-relaxed">{x}</Card></li>)}
+        <ul className="flex flex-wrap justify-center gap-4">
+          {t.do.map((x, i) => (
+            <li key={x} data-tag="<Service />" className="w-full sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.7rem)]">
+              <Card className="group flex h-full flex-col gap-4 overflow-hidden transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-acc/30">
+                <Art i={i} />
+                <p className="text-center leading-relaxed">{x}</p>
+              </Card>
+            </li>
+          ))}
         </ul>
       </Build>
     </>

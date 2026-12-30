@@ -7,6 +7,7 @@ const isolate = (v) =>
     : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, isolate(x)]))
 export const content = {
   ar: isolate({
+ stats: { projects: "مشاريع منشورة", tools: "تقنيات وأدوات", langs: "لغات الواجهات", years: "سنوات الخبرة في الواجهات", months: "أشهر في تطوير الواجهات" },
  "nav": [
   "نبذة عني",
   "المشاريع",
@@ -79,6 +80,7 @@ export const content = {
  "failed": "تعذّر إرسال الرسالة. حاول مرة أخرى أو راسلني عبر البريد الإلكتروني."
 }),
   en: {
+    stats: { projects: 'Live projects', tools: 'Technologies and tools', langs: 'Interface languages', years: 'Years of front-end experience', months: 'Months in front-end' },
     nav: ['About', 'Projects', 'Skills', 'Contact'], status: 'Available for work', name: 'Rabee Samara', tag: 'I build fast, responsive interfaces with React and Tailwind CSS, in Arabic and English.', work: 'View my projects', contact: 'Contact me', cv: 'Download CV', light: 'Light', dark: 'Dark', other: 'ع', menu: 'Menu',
     aboutT: 'About me', about: 'I am a front-end developer with a diploma in software engineering. I build modern, responsive and easy-to-use web experiences. I work with HTML, CSS, JavaScript, React, Tailwind CSS, shadcn/ui, Material UI and Bootstrap, and use Git and GitHub to manage code.',
     expT: 'Education and experience', exp: [['Data Operator and Branch Support Assistant', 'UNRWA Microfinance Department, Swaida', 'June 2022 - Present'], ['Data Operator', 'Syrian Arab Red Crescent, Swaida', 'February 2021 - June 2022'], ['Technical Diploma in Software Engineering', 'Industrial Technical Institute, Syria', '2012 - 2014']],
